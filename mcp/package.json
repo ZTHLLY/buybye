@@ -1,0 +1,13 @@
+{
+  "name": "@buybye/mcp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4"
+  }
+}
