@@ -10,7 +10,7 @@
     "dev": "node dev.ts",
     "typecheck": "tsc --noEmit",
     "build": "pnpm -r build",
-    "test": "node --test apps/server/*.test.ts"
+    "test": "node --test apps/server/tests/*.test.ts"
   },
   "devDependencies": {
     "@types/node": "^24",

@@ -40,10 +40,11 @@ function encodeMessage(message: Message) {
 }
 
 function decodeCall(call: { id: string; function: { name: string; arguments: string } }): ToolCall {
+  const args = call.function.arguments
   return {
     id: call.id,
     name: call.function.name,
-    arguments: z.record(z.string(), z.unknown()).parse(JSON.parse(call.function.arguments)),
+    arguments: z.record(z.string(), z.unknown()).parse(args.trim() ? JSON.parse(args) : {}),
   }
 }
 
