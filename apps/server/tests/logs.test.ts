@@ -2,8 +2,8 @@ import assert from 'node:assert/strict'
 import { once } from 'node:events'
 import { createServer } from 'node:http'
 import { test } from 'node:test'
-import { createApi } from './index.ts'
-import { service } from './services.ts'
+import { createApi } from '../index.ts'
+import { service } from '../services.ts'
 
 test('MCP error bodies stay out of logs and API responses', async t => {
   const upstream = createServer((_, res) => res.writeHead(500).end('SECRET_MARKER'))
