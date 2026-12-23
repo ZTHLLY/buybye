@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict'
 import { once } from 'node:events'
 import { test } from 'node:test'
-import { startMcp } from '../../mcp/index.ts'
-import { service } from './services.ts'
+import { startMcp } from '../../../mcp/index.ts'
+import { service } from '../services.ts'
 
 test('one HTTP endpoint serves parallel tools without a stdio fallback', async t => {
   const http = startMcp(0)
